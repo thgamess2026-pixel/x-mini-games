@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X Mini Game</title>
+<style>
+body {
+  background: #080d18;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+h1 { color: #00e5ff; }
+#score { font-size: 64px; }
+button {
+  background: #00e5ff;
+  color: #080d18;
+  border: none;
+  border-radius: 16px;
+  padding: 20px 50px;
+  font-size: 24px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+</style>
+</head>
+<body>
+<h1>TAP CHALLENGE</h1>
+<p>ボタンを押してスコアを増やそう！</p>
+<div id="score">0</div>
+<button onclick="tap()">TAP!</button>
+<script>
+let score = 0;
+function tap() {
+  document.getElementById('score').textContent = ++score;
+}
+</script>
+</body>
+</html>
